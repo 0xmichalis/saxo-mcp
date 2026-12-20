@@ -183,4 +183,4 @@ Pre-commit hooks (fmt, clippy, check, test) are installed by `cargo-husky` on th
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE). Third-party code and notices remain under their original terms.
